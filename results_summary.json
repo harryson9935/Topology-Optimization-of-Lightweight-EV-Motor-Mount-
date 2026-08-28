@@ -1,0 +1,34 @@
+{
+  "material": "Aluminum 6061-T6",
+  "E_Pa": 68900000000.0,
+  "nu": 0.33,
+  "yield_MPa": 276.0,
+  "density_kg_m3": 2700.0,
+  "domain_mm": [
+    150.0,
+    90.0,
+    7.0
+  ],
+  "mesh": [
+    150,
+    90
+  ],
+  "volfrac_target": 0.72,
+  "loads_N": {
+    "vertical_each_bolt": 686.7,
+    "torque_couple_force": 1666.6666666666667,
+    "motor_mass_kg": 35.0,
+    "dynamic_factor_g": 4.0,
+    "peak_motor_torque_Nm": 150.0
+  },
+  "results": {
+    "iterations": 16,
+    "final_volume_fraction": 0.7199658297673808,
+    "baseline_mass_g": 255.15000000000003,
+    "optimized_mass_g": 183.6992814651472,
+    "weight_reduction_pct": 28.003417023261935,
+    "max_von_mises_MPa": 41.90381821571122,
+    "max_displacement_mm": 0.038535461009003014,
+    "factor_of_safety": 6.586511963640532
+  }
+}
